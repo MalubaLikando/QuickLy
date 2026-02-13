@@ -1,0 +1,159 @@
+﻿:root {
+  --bg: #f6efe4;
+  --ink: #1f2937;
+  --muted: #4b5563;
+  --accent: #14532d;
+  --accent-2: #166534;
+  --off: #b91c1c;
+  font-family: "Trebuchet MS", "Gill Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 340px;
+  min-height: 280px;
+  background: radial-gradient(circle at 20% 10%, #fff7ed 0%, #f6efe4 62%, #f1e4cc 100%);
+  color: var(--ink);
+}
+
+.panel {
+  position: relative;
+  padding: 18px 16px 20px;
+}
+
+.bubble {
+  position: relative;
+  background: #fffdf8;
+  border: 2px solid #d6c8ae;
+  border-radius: 24px;
+  padding: 16px 14px 14px;
+  box-shadow: 0 10px 24px rgba(101, 84, 55, 0.18);
+}
+
+.bubble::after {
+  content: "";
+  position: absolute;
+  left: 30px;
+  bottom: -16px;
+  width: 22px;
+  height: 22px;
+  background: #fffdf8;
+  border-right: 2px solid #d6c8ae;
+  border-bottom: 2px solid #d6c8ae;
+  transform: rotate(40deg);
+}
+
+.tiny {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7c5e3d;
+}
+
+h1 {
+  margin: 5px 0 6px;
+  font-size: 20px;
+  line-height: 1.15;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.state-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: #f8f2e7;
+}
+
+.state-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #9ca3af;
+}
+
+.state-dot.on {
+  background: #16a34a;
+}
+
+.state-dot.off {
+  background: var(--off);
+}
+
+.state-text {
+  margin: 0;
+  font-size: 13px;
+}
+
+.toggle {
+  width: 100%;
+  margin-top: 10px;
+  border: none;
+  border-radius: 14px;
+  padding: 10px;
+  background: linear-gradient(180deg, var(--accent-2), var(--accent));
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.toggle:hover {
+  filter: brightness(1.05);
+}
+
+.toggle:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.steps {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  color: #374151;
+  font-size: 12px;
+}
+
+.steps li {
+  margin-bottom: 3px;
+}
+
+.notice {
+  min-height: 16px;
+  margin: 8px 0 0;
+  color: #92400e;
+  font-size: 12px;
+}
+
+.trail {
+  position: absolute;
+  border-radius: 999px;
+  background: #fffdf8;
+  border: 2px solid #d6c8ae;
+}
+
+.trail.one {
+  left: 18px;
+  bottom: 4px;
+  width: 14px;
+  height: 14px;
+}
+
+.trail.two {
+  left: 8px;
+  bottom: -8px;
+  width: 9px;
+  height: 9px;
+}

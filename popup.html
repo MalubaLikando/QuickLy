@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Dictionary</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <section class="bubble" aria-labelledby="title">
+        <p class="tiny">Quick Dictionary</p>
+        <h1 id="title">Hover over any word</h1>
+        <p class="subtitle">Turn hover mode on, then move your mouse over text to see definitions.</p>
+
+        <div class="state-row">
+          <span id="state-dot" class="state-dot" aria-hidden="true"></span>
+          <p id="state-text" class="state-text">Checking current tab...</p>
+        </div>
+
+        <button id="toggle-button" class="toggle" type="button">Enable Hover Mode</button>
+
+        <ol class="steps">
+          <li>Open a normal web page.</li>
+          <li>Enable hover mode here.</li>
+          <li>Hover on a word for ~0.5s.</li>
+        </ol>
+
+        <p id="notice" class="notice" role="status" aria-live="polite"></p>
+      </section>
+      <div class="trail one" aria-hidden="true"></div>
+      <div class="trail two" aria-hidden="true"></div>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
